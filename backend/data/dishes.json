@@ -1,0 +1,32 @@
+[
+  {
+    "dishId": 1,
+    "dishName": "Paneer Butter Masala",
+    "imageUrl": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7",
+    "isPublished": true
+  },
+  {
+    "dishId": 2,
+    "dishName": "Chicken Biryani",
+    "imageUrl": "https://images.unsplash.com/photo-1589302168068-964664d93dc0",
+    "isPublished": true
+  },
+  {
+    "dishId": 3,
+    "dishName": "Masala Dosa",
+    "imageUrl": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976",
+    "isPublished": false
+  },
+  {
+    "dishId": 4,
+    "dishName": "Veg Hakka Noodles",
+    "imageUrl": "https://images.unsplash.com/photo-1585032226651-759b368d7246",
+    "isPublished": true
+  },
+  {
+    "dishId": 5,
+    "dishName": "Gulab Jamun",
+    "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950",
+    "isPublished": false
+  }
+]

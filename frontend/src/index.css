@@ -1,0 +1,8 @@
+/* index.css
+   This file pulls in Tailwind's base styles, component classes,
+   and utility classes. Without these three lines, none of the
+   Tailwind classes used in our components (e.g. "flex", "p-4") would work.
+*/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
